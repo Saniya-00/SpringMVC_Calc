@@ -1,0 +1,11 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<body>
+<h2>Calculator</h2>
+<form th:action="@{/add}" th:object="${calc}" method="post">
+    Number1: <input type="text" th:field="*{num1}"/><br>
+    Number2: <input type="text" th:field="*{num2}"/><br>
+    <input type="submit" value="Add"/>
+</form>
+</body>
+</html>
